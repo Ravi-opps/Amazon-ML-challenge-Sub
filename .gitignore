@@ -1,0 +1,6 @@
+# Local datasets are too large for a standard GitHub repository.
+student_resource/dataset/
+
+# macOS metadata
+.DS_Store
+__MACOSX/
